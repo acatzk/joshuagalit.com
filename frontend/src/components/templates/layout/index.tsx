@@ -5,13 +5,17 @@ import { cn } from '~/utils/cn'
 
 type LayoutProps = {
   metaTitle?: string
+  className?: string
   children: ReactNode
 }
 
-export default function Layout({ metaTitle, children }: LayoutProps): JSX.Element {
+const Layout = ({ metaTitle, className, children }: LayoutProps): JSX.Element => {
   return (
     <div
-      className={cn('overflow-hidden bg-white transition-colors', 'duration-700 dark:bg-slate-900')}
+      className={cn(
+        'overflow-hidden bg-white transition-colors duration-700 dark:bg-slate-900',
+        className
+      )}
     >
       <Head>
         <title>{(metaTitle as string) ?? 'Joshua Galit'}</title>
@@ -26,3 +30,5 @@ export default function Layout({ metaTitle, children }: LayoutProps): JSX.Elemen
     </div>
   )
 }
+
+export default Layout
