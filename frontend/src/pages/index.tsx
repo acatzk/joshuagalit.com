@@ -1,8 +1,8 @@
 import fs from 'fs'
-import React from 'react'
 import matter from 'gray-matter'
 import dynamic from 'next/dynamic'
 import type { GetStaticProps } from 'next'
+import React, { useEffect, useState } from 'react'
 
 import { Blog } from '~/utils/types'
 import Layout from '~/components/templates/layout'
@@ -50,8 +50,29 @@ type IndexProps = {
 }
 
 export default function Index({ posts }: IndexProps): JSX.Element {
+  const [disableAos] = useState(() => {
+    const win =
+      typeof window !== 'undefined'
+        ? (window as typeof window & { __homeHasAnimated?: boolean })
+        : undefined
+    return win?.__homeHasAnimated === true
+  })
+
+  useEffect(() => {
+    const win =
+      typeof window !== 'undefined'
+        ? (window as typeof window & { __homeHasAnimated?: boolean })
+        : undefined
+
+    return () => {
+      if (win !== undefined) {
+        win.__homeHasAnimated = true
+      }
+    }
+  }, [])
+
   return (
-    <Layout>
+    <Layout className={disableAos ? 'disable-aos' : undefined}>
       <HeroSection />
       <SocialLinkSection />
       <AboutSection />
