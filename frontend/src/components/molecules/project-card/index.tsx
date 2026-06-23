@@ -30,15 +30,17 @@ export const ProjectCard = ({ project }: ProjectCardProps): JSX.Element => {
   }
 
   return (
-    <Card className="select-none">
-      <Image
-        src={imageUrl}
-        width={500}
-        height={256}
-        priority
-        alt=""
-        style={{ width: 'auto', height: 'auto' }}
-      />
+    <Card className="group select-none border-slate-200/50 bg-white/60 dark:border-slate-800 dark:bg-slate-900/40 backdrop-blur-sm shadow-md transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:border-indigo-400/50">
+      <div className="relative overflow-hidden aspect-video w-full rounded-t-lg">
+        <Image
+          src={imageUrl}
+          width={500}
+          height={256}
+          priority
+          alt={title}
+          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+        />
+      </div>
       <CardContent className="mt-4 text-slate-600 dark:text-slate-300">
         <div className="flex items-center gap-x-1">{renderRatings(rating)}</div>
         <CardTitle className={cn(nunito.className, 'mt-2')}>{title}</CardTitle>

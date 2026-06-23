@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import dynamic from 'next/dynamic'
 import { useTheme } from 'next-themes'
-import DarkModeToggle from 'react-dark-mode-toggle'
 import React, { ReactNode, useEffect, useState } from 'react'
 
 import { cn } from '~/utils/cn'
@@ -11,6 +11,10 @@ import { Badge } from '~/components/atoms/badge'
 import { Button } from '~/components/atoms/button'
 import ScrollProgress from '~/lib/scroll-progress'
 import { LogoTitle } from '~/components/atoms/logo-title'
+
+const DarkModeToggle = dynamic(async () => await import('react-dark-mode-toggle'), {
+  ssr: false
+})
 
 type BlogLayoutProps = {
   title: string

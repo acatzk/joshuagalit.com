@@ -1,4 +1,4 @@
-export interface IProject {
+export type IProject = {
   imageUrl: string
   title: string
   description: string

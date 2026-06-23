@@ -10,13 +10,51 @@ export type Experience = {
   company: Company
   description: string
   yearFrom: number
-  yearTo: number
+  yearTo: number | string
   delay: number
 }
 
 export const experiences: Experience[] = [
   {
     id: 1,
+    jobTitle: 'Founder & Lead Developer',
+    company: {
+      name: 'Filipino Reels',
+      image: '/images/experience/filipino-reels.svg',
+      position: 'Self Employed'
+    },
+    description: `
+      Leading the end-to-end planning, design, and development of <strong>Filipino Reels</strong>, a startup digital media platform. I own the entire product lifecycle—from initial wireframing to production deployment.
+      <br />
+      <br />I designed the complete UX/UI in <strong>Figma</strong>, created the responsive frontend, and built the admin/editor/viewer studio dashboard. The backend architecture is powered by a high-performance <strong>Hono API</strong>, deployed and hosted on <strong>Cloudflare</strong>.
+      <br />
+      <br />Additionally, I am currently developing the <strong>Filipino Recap Reels</strong> mobile app using <strong>Flutter</strong> (work-in-progress).
+    `,
+    yearFrom: 2026,
+    yearTo: 'Present',
+    delay: 50
+  },
+  {
+    id: 2,
+    jobTitle: 'Web Developer / SEO Developer',
+    company: {
+      name: 'EveryWatch',
+      image: '/images/experience/everywatch.svg',
+      position: 'Full Time'
+    },
+    description: `
+      From March 4, 2024, to April 2026, I worked as a Web Developer and SEO Developer at EveryWatch. During my 2-year tenure, I was instrumental in driving both frontend and backend development in a fast-paced startup environment.
+      <br />
+      <br />I specialized in building responsive and performant user interfaces using <strong>Next.js</strong>, while architecting and integrating scalable backend solutions with a <strong>C# .NET API</strong>. I was heavily involved in database design, optimization, and management to ensure data integrity and high performance.
+      <br />
+      <br />Additionally, I led SEO research and implementation strategies to boost search visibility, managed content systems via headless CMS integration, and streamlined deployment workflows. My role allowed me to exercise a strong business and product mindset, acting as a key startup developer aligning technical engineering with business objectives.
+    `,
+    yearFrom: 2024,
+    yearTo: 2026,
+    delay: 100
+  },
+  {
+    id: 3,
     jobTitle: 'Jr. Web Developer',
     company: {
       name: 'Sun Asterisk Philippines',
@@ -42,10 +80,10 @@ export const experiences: Experience[] = [
     `,
     yearFrom: 2022,
     yearTo: 2023,
-    delay: 100
+    delay: 150
   },
   {
-    id: 2,
+    id: 4,
     jobTitle: 'Freelance Web Developer & Video Editor',
     company: {
       name: 'Upwork',
@@ -55,15 +93,15 @@ export const experiences: Experience[] = [
     description: `
       I freelanced as a Web Developer and Video Editor on Upwork. Specializing in Premiere Pro, I collaborated on top-rated video projects, with some videos reaching millions of views. Simultaneously, I worked on diverse web development projects, creating responsive and feature-rich websites. 
       <br />
-       <br />
+      <br />
       This dual experience enhanced my skills in both fields, allowing me to deliver exceptional results while working closely with clients to meet their unique needs.
     `,
     yearFrom: 2020,
     yearTo: 2022,
-    delay: 150
+    delay: 200
   },
   {
-    id: 3,
+    id: 5,
     jobTitle: 'Data Encoder',
     company: {
       name: 'Conversion Technologies, Inc. - ZM (CTI-ZM)',
@@ -78,10 +116,10 @@ export const experiences: Experience[] = [
     `,
     yearFrom: 2019,
     yearTo: 2020,
-    delay: 200
+    delay: 250
   },
   {
-    id: 4,
+    id: 6,
     jobTitle: 'Technical Support Engineer',
     company: {
       name: 'Northgate Technologies, Inc.',
@@ -96,6 +134,6 @@ export const experiences: Experience[] = [
     `,
     yearFrom: 2018,
     yearTo: 2019,
-    delay: 250
+    delay: 300
   }
 ]

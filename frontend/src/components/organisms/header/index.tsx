@@ -1,7 +1,7 @@
+import dynamic from 'next/dynamic'
 import { useTheme } from 'next-themes'
-import { Link as ScrollLink } from 'react-scroll'
 import React, { useEffect, useState } from 'react'
-import DarkModeToggle from 'react-dark-mode-toggle'
+import { Link as ScrollLink } from 'react-scroll'
 
 import { cn } from '~/utils/cn'
 import { TLink } from '~/utils/types'
@@ -9,6 +9,10 @@ import { Button } from '~/components/atoms/button'
 import { LogoTitle } from '~/components/atoms/logo-title'
 import useScreenCondition from '~/hooks/useScreenCondition'
 import { NavPopover } from '~/components/molecules/nav-popover/NavPopover'
+
+const DarkModeToggle = dynamic(async () => await import('react-dark-mode-toggle'), {
+  ssr: false
+})
 
 type HeaderProps = {
   links: TLink[]

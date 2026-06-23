@@ -6,7 +6,11 @@ import { Card } from '~/components/atoms/card'
 import { responseDataSchema } from '~/utils/types'
 import { TropyIcon } from '~/utils/icons/TropyIcon'
 
-export const StackOverflowCard = (): JSX.Element => {
+type TStackOverflowCardProps = {
+  className?: string
+}
+
+export const StackOverflowCard = ({ className }: TStackOverflowCardProps): JSX.Element => {
   const [totalReputation, setTotalReputation] = useState<number>(1)
 
   const fetchData = async (): Promise<void> => {
@@ -33,12 +37,12 @@ export const StackOverflowCard = (): JSX.Element => {
   }, [])
 
   return (
-    <div className="absolute right-0 z-10">
+    <div className={cn('absolute right-0 z-20', className)}>
       <Card
         className={cn(
-          'relative w-full max-w-[240px] border border-slate-200 backdrop-blur-xl',
-          'bg-[#FDFDFD]/50 blur-none hover:bg-[#FDFDFD]/80 dark:border-slate-700',
-          'transition-colors duration-700 dark:bg-slate-900/50 hover:dark:bg-slate-900/80'
+          'relative w-full max-w-[240px] border border-slate-200/50 backdrop-blur-xl',
+          'border-white/20 bg-white/40 shadow-lg dark:border-slate-800/50',
+          'transition-all duration-300 hover:scale-105 hover:shadow-xl dark:bg-slate-900/40'
         )}
       >
         <div className="px-6 py-3">

@@ -39,15 +39,17 @@ export default function AboutSection(): JSX.Element {
             <SectionTitle title="Who Am I" />
           </div>
           <div className="mt-4" data-aos="fade-down" data-aos-delay="700">
-            <p className="section-p">
-              I&apos;m Josh, currently based in the province of Leyte. With over 2 years of hands-on
-              experience in web development, including 1+ year of freelancing, I bring a wealth of
-              expertise to the table. I thrive in high-pressure environments, showcase adaptability
-              in various situations, and exhibit flexibility in my role.
+            <p className="section-p leading-relaxed">
+              I&apos;m Josh, an <strong>AI-Directed Engineer</strong> with over 7 years of hands-on
+              experience architecting high-performance systems. I can develop fullstack web, mobile
+              apps, and desktop applications. My expertise spans backend API design, database
+              optimization, and cloud operations.
               <br />
               <br />
-              If you&apos;re looking for a professional with a solid background in web development
-              and a creative touch in video editing, consider me for your needs!
+              With a business-focused startup mindset, I manage end-to-end task integration and
+              technical growth strategies like search engine optimization (SEO) research and
+              implementation. If you are looking for an adaptive, full-stack developer who can
+              bridge technical engineering with business growth, let&apos;s build together!
             </p>
           </div>
         </div>

@@ -8,21 +8,28 @@ export const SkillCard = ({ title, image }: Skill): JSX.Element => {
   return (
     <div
       className={cn(
-        'rounded-xl border border-transparent bg-slate-50 ',
-        'transition-colors duration-700 hover:shadow-lg dark:border-slate-700',
-        'h-44 flex-1 dark:bg-slate-800 hover:dark:border-slate-400'
+        'rounded-xl border border-slate-200/50 bg-white/60 shadow-sm backdrop-blur-sm',
+        'transition-all duration-300 ease-out hover:-translate-y-1.5 hover:scale-[1.03] hover:shadow-xl hover:border-indigo-400/60',
+        'h-36 flex-1 dark:border-slate-800 dark:bg-slate-900/40 hover:dark:border-indigo-500/60'
       )}
     >
-      <div className="relative flex flex-col items-center space-y-6 px-6 py-8">
-        <Image
-          src={image}
-          width={50}
-          height={50}
-          priority
-          alt=""
-          style={{ width: 'auto', height: 'auto' }}
-        />
-        <h2 className="text-base font-medium text-slate-700 dark:text-slate-300 sm:text-lg md:text-xl">
+      <div className="flex flex-col items-center justify-center h-full p-4 space-y-3">
+        <div className="relative w-12 h-12 flex items-center justify-center">
+          <Image
+            src={image}
+            alt={title}
+            width={48}
+            height={48}
+            className={cn(
+              'object-contain w-12 h-12',
+              image.endsWith('.svg') && ['Strapi (CMS)'].includes(title)
+                ? 'dark:invert dark:brightness-200'
+                : ''
+            )}
+            priority
+          />
+        </div>
+        <h2 className="text-sm font-semibold text-slate-700 dark:text-slate-200 text-center truncate w-full sm:text-base">
           {title}
         </h2>
       </div>

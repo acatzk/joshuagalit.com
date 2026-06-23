@@ -18,8 +18,12 @@ export default function ExperienceSection(): JSX.Element {
 
       {/* Content */}
       <div className="relative flex flex-col space-y-4">
-        {visibleExperiences.map((exp) => (
-          <ExperienceTimeLine key={exp.id} exp={exp} />
+        {visibleExperiences.map((exp, index) => (
+          <ExperienceTimeLine
+            key={exp.id}
+            exp={exp}
+            isLast={index === visibleExperiences.length - 1}
+          />
         ))}
         {experiences.length > 2 && (
           <div className="flex w-full items-center justify-center py-6">

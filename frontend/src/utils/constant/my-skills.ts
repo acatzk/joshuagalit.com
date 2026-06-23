@@ -119,5 +119,55 @@ export const myskills: Skill[] = [
     title: 'Photoshop',
     image: '/images/my-skills/photoshop.png',
     delay: 1500
+  },
+  {
+    title: 'Python',
+    image: '/images/my-skills/python.svg',
+    delay: 1550
+  },
+  {
+    title: 'PostgreSQL',
+    image: '/images/my-skills/postgresql.svg',
+    delay: 1600
+  },
+  {
+    title: 'Strapi (CMS)',
+    image: '/images/my-skills/strapi.svg',
+    delay: 1650
+  },
+  {
+    title: 'SEO',
+    image: '/images/my-skills/seo.svg',
+    delay: 1700
+  },
+  {
+    title: 'OpenAI',
+    image: '/images/my-skills/openai.svg',
+    delay: 1750
+  },
+  {
+    title: 'Claude AI',
+    image: '/images/my-skills/claude.svg',
+    delay: 1800
+  },
+  {
+    title: 'Gemini AI',
+    image: '/images/my-skills/gemini.svg',
+    delay: 1850
+  },
+  {
+    title: 'Cloudflare',
+    image: '/images/my-skills/cloudflare.svg',
+    delay: 1900
+  },
+  {
+    title: 'Hono API',
+    image: '/images/my-skills/hono.svg',
+    delay: 1950
+  },
+  {
+    title: 'Drizzle',
+    image: '/images/my-skills/drizzle.svg',
+    delay: 2000
   }
 ]
