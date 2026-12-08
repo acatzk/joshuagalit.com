@@ -13,7 +13,7 @@ const Layout = ({ metaTitle, className, children }: LayoutProps): JSX.Element =>
   return (
     <div
       className={cn(
-        'overflow-hidden bg-white transition-colors duration-700 dark:bg-slate-900',
+        'overflow-x-clip bg-white transition-colors duration-700 dark:bg-slate-900',
         className
       )}
     >

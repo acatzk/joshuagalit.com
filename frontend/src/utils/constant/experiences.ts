@@ -24,11 +24,11 @@ export const experiences: Experience[] = [
       position: 'Self Employed'
     },
     description: `
-      Leading the end-to-end planning, design, and development of <strong>Filipino Reels</strong>, a startup digital media platform. I own the entire product lifecycle—from initial wireframing to production deployment.
+      Leading the end-to-end planning, design, and engineering of <strong>Filipino Reels</strong> (<a href="https://filipino-reels.org" target="_blank" rel="noopener noreferrer" class="underline hover:text-sky-500">filipino-reels.org</a>), a digital media and short-form Pinoy movie &amp; drama recap platform. I own the entire product lifecycle—from <strong>Figma</strong> UX/UI wireframing to multi-platform production deployment.
       <br />
-      <br />I designed the complete UX/UI in <strong>Figma</strong>, created the responsive frontend, and built the admin/editor/viewer studio dashboard. The backend architecture is powered by a high-performance <strong>Hono API</strong>, deployed and hosted on <strong>Cloudflare</strong>.
+      <br />I engineered the public web platform and <strong>Filipino Reels Studio</strong> (admin/editor/viewer CMS) with <strong>Next.js (App Router)</strong>, <strong>TypeScript</strong>, <strong>Tailwind CSS</strong>, and <strong>Zustand</strong>, backed by a high-performance edge <strong>Hono API</strong> on <strong>Cloudflare Workers</strong> with <strong>Drizzle ORM</strong>, <strong>Neon PostgreSQL</strong>, and <strong>Cloudflare R2</strong> for global media delivery.
       <br />
-      <br />Additionally, I am currently developing the <strong>Filipino Recap Reels</strong> mobile app using <strong>Flutter</strong> (work-in-progress).
+      <br />I also completed and shipped the <strong>Filipino Reels Mobile</strong> app on <a href="https://play.google.com/store/apps/details?id=com.filipino_reels.app" target="_blank" rel="noopener noreferrer" class="underline hover:text-sky-500">Google Play</a> using <strong>Flutter</strong> and <strong>Dart</strong> (Feature-First Clean Architecture with <strong>GetX</strong>), featuring a vertical &ldquo;For You&rdquo; Reels feed with local disk caching, <strong>Cloudflare R2</strong> progressive MP4 streaming, <strong>Firebase Cloud Messaging</strong> push notifications, 5-language localization, and full monetization via <strong>RevenueCat</strong>, <strong>Google Play Billing</strong>, <strong>AdMob</strong>, and <strong>PayMongo</strong>.
     `,
     yearFrom: 2026,
     yearTo: 'Present',

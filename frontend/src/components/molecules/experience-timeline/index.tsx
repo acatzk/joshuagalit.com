@@ -21,13 +21,13 @@ export const ExperienceTimeLine = ({
       data-aos-delay={exp.delay}
     >
       <div className="flex items-start space-x-2 self-stretch sm:space-x-6 md:space-x-8">
-        <div className="relative hidden shrink-0 rounded bg-slate-100 shadow-md dark:bg-slate-800 md:block">
-          <span className="relative z-20 px-2 py-1.5 text-sm font-bold">
+        <div className="relative hidden shrink-0 rounded bg-slate-100 py-1 text-center shadow-md dark:bg-slate-800 md:flex md:w-32 md:items-center md:justify-center">
+          <span className="relative z-20 whitespace-nowrap px-2 text-sm font-bold">
             {cn(exp.yearFrom + ' - ' + exp.yearTo)}
           </span>
-          <span className="absolute -right-2 top-0.5 rotate-45 bg-slate-100 p-2.5 dark:bg-slate-800"></span>
+          <span className="absolute -right-1.5 top-1/2 h-3 w-3 -translate-y-1/2 rotate-45 bg-slate-100 dark:bg-slate-800"></span>
         </div>
-        <div className="flex flex-col items-center self-stretch">
+        <div className="flex flex-col items-center self-stretch pt-0.5">
           <span className="h-6 w-6 shrink-0 rounded-full bg-sky-500"></span>
           {!isLast && (
             <span className="mt-2 w-1.5 flex-1 rounded-full bg-slate-200 dark:bg-slate-700"></span>

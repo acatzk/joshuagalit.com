@@ -10,6 +10,44 @@ export type IProject = {
 
 export const myProjects: IProject[] = [
   {
+    imageUrl: '/images/projects/filipino-reels-mobile.svg',
+    title: 'Filipino Reels Mobile',
+    description:
+      'A production vertical video streaming mobile app ("For You" Reels) for Pinoy movie and drama recaps, built with Flutter & Dart using Feature-First Clean Architecture and GetX. Powered by Cloudflare R2 progressive MP4 streaming with local disk caching, FCM push notifications, 5-language localization, and monetization via RevenueCat, Google Play Billing, AdMob, and PayMongo.',
+    rating: 5,
+    demoUrl: 'https://play.google.com/store/apps/details?id=com.filipino_reels.app',
+    sourceCodeUrl: '',
+    tags: [
+      'flutter',
+      'dart',
+      'getx',
+      'cloudflare-r2',
+      'hono-api',
+      'firebase-fcm',
+      'revenuecat',
+      'admob',
+      'google-play'
+    ]
+  },
+  {
+    imageUrl: '/images/projects/filipino-reels-platform.svg',
+    title: 'Filipino Reels Official Website',
+    description:
+      'The official streaming website for Filipino Reels (filipino-reels.org), featuring Pinoy movie and teleserye recaps, a trending showcase, searchable catalog, VIP membership details, and direct Google Play app integration. Built with Next.js App Router, TypeScript, Tailwind CSS, and SEO-optimized structured data.',
+    rating: 5,
+    demoUrl: 'https://filipino-reels.org',
+    sourceCodeUrl: '',
+    tags: [
+      'next.js',
+      'typescript',
+      'tailwindcss',
+      'seo',
+      'hono-api',
+      'cloudflare-workers',
+      'cloudflare-r2'
+    ]
+  },
+  {
     imageUrl: 'https://utfs.io/f/81df6788-8353-423e-9cca-566a0d8a5559-foyl3p.png',
     title: 'Meme me 2.0',
     description:
