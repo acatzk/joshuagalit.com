@@ -52,25 +52,34 @@ export const ProjectCard = ({ project }: ProjectCardProps): JSX.Element => {
           ))}
         </div>
         <p className={cn(openSans.className, 'mt-2 text-sm')}>{description}</p>
-        <div className="mt-6 grid grid-cols-2 gap-x-4">
-          <Button
-            variant="primary"
-            size={isMediumScreen ? 'lg' : 'xl'}
-            className="relative rounded-sm text-base"
-            onClick={() => window.open(sourceCodeUrl, '_blank')}
-          >
-            <Github size={18} className="absolute left-4" />
-            Code
-          </Button>
-          <Button
-            variant="outline"
-            size={isMediumScreen ? 'lg' : 'xl'}
-            className="relative rounded-sm text-base"
-            onClick={() => window.open(demoUrl, '_blank')}
-          >
-            <Link size={18} className="absolute left-4" />
-            Demo
-          </Button>
+        <div
+          className={cn(
+            'mt-6 grid gap-x-4',
+            sourceCodeUrl !== '' && demoUrl !== '' ? 'grid-cols-2' : 'grid-cols-1'
+          )}
+        >
+          {sourceCodeUrl !== '' && (
+            <Button
+              variant="primary"
+              size={isMediumScreen ? 'lg' : 'xl'}
+              className="relative rounded-sm text-base"
+              onClick={() => window.open(sourceCodeUrl, '_blank')}
+            >
+              <Github size={18} className="absolute left-4" />
+              Code
+            </Button>
+          )}
+          {demoUrl !== '' && (
+            <Button
+              variant={sourceCodeUrl !== '' ? 'outline' : 'primary'}
+              size={isMediumScreen ? 'lg' : 'xl'}
+              className="relative rounded-sm text-base"
+              onClick={() => window.open(demoUrl, '_blank')}
+            >
+              <Link size={18} className="absolute left-4" />
+              Demo
+            </Button>
+          )}
         </div>
       </CardContent>
     </Card>

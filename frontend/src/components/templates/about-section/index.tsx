@@ -41,15 +41,17 @@ export default function AboutSection(): JSX.Element {
           <div className="mt-4" data-aos="fade-down" data-aos-delay="700">
             <p className="section-p leading-relaxed">
               I&apos;m Josh, an <strong>AI-Directed Engineer</strong> with over 7 years of hands-on
-              experience architecting high-performance systems. I can develop fullstack web, mobile
-              apps, and desktop applications. My expertise spans backend API design, database
-              optimization, and cloud operations.
+              experience architecting high-performance systems. I build and ship full-stack web
+              platforms, production <strong>Flutter</strong> mobile apps, and desktop applications.
+              My expertise spans backend API design, database optimization, and edge cloud
+              operations.
               <br />
               <br />
-              With a business-focused startup mindset, I manage end-to-end task integration and
-              technical growth strategies like search engine optimization (SEO) research and
-              implementation. If you are looking for an adaptive, full-stack developer who can
-              bridge technical engineering with business growth, let&apos;s build together!
+              As the Founder &amp; Lead Developer of <strong>Filipino Reels</strong>, I&apos;ve
+              taken a complete digital media ecosystem—web portal, creator studio CMS, Cloudflare
+              Workers edge API, and a live Google Play mobile app—from Figma wireframes to
+              production. With a business-focused startup mindset, I bridge technical engineering
+              with growth strategies like SEO. Let&apos;s build together!
             </p>
           </div>
         </div>

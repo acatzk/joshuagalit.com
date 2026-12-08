@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="web-bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#130916"/>
+      <stop offset="100%" stop-color="#07070B"/>
+    </linearGradient>
+    <radialGradient id="web-glow-1" cx="0.2" cy="0.25" r="0.55">
+      <stop offset="0%" stop-color="#CD58C3" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#CD58C3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="web-glow-2" cx="0.82" cy="0.72" r="0.5">
+      <stop offset="0%" stop-color="#F38B39" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F38B39" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="web-brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F38B39"/>
+      <stop offset="100%" stop-color="#CD58C3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#web-bg)"/>
+  <rect width="800" height="450" fill="url(#web-glow-1)"/>
+  <rect width="800" height="450" fill="url(#web-glow-2)"/>
+
+  <!-- Browser Window Mockup -->
+  <g transform="translate(56, 48)">
+    <rect width="688" height="354" rx="18" fill="#0B0F1A" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <!-- Top Chrome -->
+    <rect width="688" height="38" rx="18" fill="#111827"/>
+    <rect y="20" width="688" height="18" fill="#111827"/>
+    <circle cx="24" cy="19" r="5" fill="#EF4444"/>
+    <circle cx="42" cy="19" r="5" fill="#F59E0B"/>
+    <circle cx="60" cy="19" r="5" fill="#22C55E"/>
+    <rect x="194" y="9" width="300" height="20" rx="10" fill="rgba(255,255,255,0.06)"/>
+    <text x="344" y="23" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">filipino-reels.org</text>
+
+    <!-- Inside Content -->
+    <g transform="translate(36, 70)">
+      <circle cx="24" cy="24" r="22" fill="url(#web-brand)"/>
+      <text x="24" y="32" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="900">F</text>
+      <text x="58" y="21" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Filipino Reels</text>
+      <text x="58" y="40" fill="#F38B39" font-family="system-ui, sans-serif" font-size="12" font-weight="600">OFFICIAL WEBSITE</text>
+
+      <text x="0" y="92" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="24" font-weight="700">Pinoy Movie &amp; Drama Recap Portal</text>
+      <text x="0" y="120" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Next.js App Router • TypeScript • Tailwind CSS • SEO • Cloudflare Edge</text>
+
+      <!-- 3 Mini Feature Cards -->
+      <g transform="translate(0, 150)">
+        <rect width="194" height="96" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+        <rect x="14" y="16" width="66" height="18" rx="9" fill="rgba(243,139,57,0.2)"/>
+        <text x="47" y="28" text-anchor="middle" fill="#F38B39" font-family="system-ui, sans-serif" font-size="10" font-weight="700">RECAPS</text>
+        <text x="14" y="56" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Trending Catalog</text>
+        <text x="14" y="74" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Search &amp; Categories</text>
+
+        <rect x="210" width="194" height="96" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+        <rect x="224" y="16" width="54" height="18" rx="9" fill="rgba(205,88,195,0.2)"/>
+        <text x="251" y="28" text-anchor="middle" fill="#E879F9" font-family="system-ui, sans-serif" font-size="10" font-weight="700">SEO</text>
+        <text x="224" y="56" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Structured Data</text>
+        <text x="224" y="74" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">JSON-LD &amp; OpenGraph</text>
+
+        <rect x="420" width="194" height="96" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+        <rect x="434" y="16" width="60" height="18" rx="9" fill="rgba(56,189,248,0.2)"/>
+        <text x="464" y="28" text-anchor="middle" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="10" font-weight="700">LIVE</text>
+        <text x="434" y="56" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">filipino-reels.org</text>
+        <text x="434" y="74" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Web &amp; Mobile Launch</text>
+      </g>
+    </g>
+  </g>
+</svg>
